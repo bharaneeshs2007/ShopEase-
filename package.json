@@ -1,0 +1,28 @@
+{
+  "name": "shopease-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ShopEase Full-Stack MERN E-Commerce Platform (Vercel + Local Monorepo)",
+  "scripts": {
+    "build": "node scripts/vercel-build.mjs",
+    "vercel-build": "node scripts/vercel-build.mjs",
+    "seed": "node backend/src/seed/seedData.js",
+    "seed:reset": "node backend/src/seed/seedData.js --reset",
+    "create-admin": "node backend/src/scripts/createAdmin.js",
+    "test:backend": "npm --prefix backend test"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.12.1",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}

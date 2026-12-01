@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#FFE4E6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgGrad)"/>
+  <circle cx="300" cy="276" r="210" fill="url(#glow)"/>
+  <ellipse cx="300" cy="468" rx="135" ry="18" fill="#0f172a" opacity="0.08"/>
+  <g filter="url(#softShadow)">
+    
+      <path d="M134 328 L178 214 L254 246 L316 218 L428 294 C456 312 464 344 438 354 L144 354 C126 354 126 340 134 328 Z" fill="#0F172A"/>
+      <path d="M132 346 L450 346 C458 360 452 374 430 374 L146 374 C128 374 126 358 132 346 Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="3"/>
+      <path d="M236 286 L342 252" stroke="#F43F5E" stroke-width="12" stroke-linecap="round"/>
+      <path d="M248 310 L358 278" stroke="#FB7185" stroke-width="8" stroke-linecap="round"/>
+    
+  </g>
+  <text x="300" y="544" text-anchor="middle" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" letter-spacing="2.2" fill="#64748b">FOOTWEAR</text>
+</svg>
