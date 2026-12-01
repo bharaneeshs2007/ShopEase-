@@ -16,8 +16,8 @@ function run(command, cwd) {
   execSync(command, { cwd, stdio: 'inherit' });
 }
 
-if (!fs.existsSync(path.join(frontendDir, 'node_modules'))) {
-  run('npm install --no-audit --no-fund', frontendDir);
+if (!fs.existsSync(path.join(frontendDir, 'node_modules', '.bin', 'vite'))) {
+  run('npm install --include=dev --no-audit --no-fund', frontendDir);
 }
 
 run('npm run build', frontendDir);
